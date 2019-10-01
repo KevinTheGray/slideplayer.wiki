@@ -270,18 +270,22 @@ Content Values:
 ### <a name="default_page-supported_platforms">default_page
 **_description:_** The default page that the slide will start on.  
 **_type:_** int  
+**_default:_** 1  
 
 ### <a name="init_change_duration_millis-supported_platforms">init_change_duration_millis
 **_description:_** The number of milliseconds the initial page is shown before animating to the next page of the PageView.   
 **_type:_** int  
+**_default:_** 1500  
 
 ### <a name="page_change_duration_millis-supported_platforms">page_change_duration_millis
 **_description:_** The number of milliseconds a page is shown before animating to the next page of the PageView.  
 **_type:_** int  
+**_default:_** 1500  
 
 ### <a name="page_change_animation_duration_millis-supported_platforms">page_change_animation_duration_millis
 **_description:_** The number of milliseconds spent animating from one page to another.  
 **_type:_** int  
+**_default:_** 800  
 
 ### <a name="page_change_curve-supported_platforms">page_change_curve
 **_description:_** The curve for the page animation.  Must match one of the options available in the [curve_utils.dart](https://github.com/flutter/slideplayer/blob/master/flutter_app/lib/utils/curve_utils.dart) file.  
