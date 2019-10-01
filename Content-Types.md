@@ -316,6 +316,18 @@ Content Values:
 **_description:_** The maximum image size of the container of each page.  
 **_type:_** number  
 
+### <a name="viewport_fraction-supported_platforms">viewport_fraction
+**_description:_** The viewport fraction of the PageView.  
+**_type:_** number  
+
+### <a name="title_top_padding-supported_platforms">title_top_padding
+**_description:_** The top padding between the image and title of each page.  
+**_type:_** number  
+
+### <a name="title_font_color-supported_platforms">title_font_color
+**_description:_** The font color of the title of each page.  It should be in the format `0xAARRGGBB`.  
+**_type:_** string  
+
 # Flutter Pillars
 **_type value_**: `"flutter_pillars"`  
 **_description_**:  The flutter pillars slide from the Flutter Live '18 presentation.  Displays the four pillars and zooms in on each.  Good example of custom content utilizing advancement steps.
