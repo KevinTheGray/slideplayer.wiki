@@ -195,7 +195,55 @@ Content Values:
 **_description_**:  The team photos slide from the Flutter Live '18 presentation.  Displays the team photos in a square mosaic style.
 
 Content Values:  
-_Coming Soon_  
+- [row_count](#row_count-team-photos)
+- [column_count](#column_count-team-photos)
+- [seed](#seed-team-photos)
+- [shuffle_initial](#shuffle_initial-team-photos)
+- [min_shown_duration_milliseconds](#min_shown_duration_milliseconds-team-photos)
+- [extra_shown_duration_max_milliseconds](#extra_shown_duration_max_milliseconds-team-photos)
+- [blink_duration_milliseconds](#blink_duration_milliseconds-team-photos)
+- [colors](#colors-team-photos)
+- [photo_files](#photo_files-team-photos)
+
+### <a name="row_count-team-photos">row_count
+**_description:_** The number of photos in each row of the mosaic.    
+**_type:_** int  
+
+### <a name="column_count-team-photos">column_count
+**_description:_** The number of photos in each column of the mosaic.    
+**_type:_** int  
+
+### <a name="seed-team-photos">seed
+**_description:_** The seed that will be used to randomize the list of photos.  
+**_type:_** int  
+
+### <a name="shuffle_initial-team-photos">shuffle_initial
+**_description:_** Whether or not the initial generated list of photos should be shuffled.  
+**_type:_** boolean  
+**_default:_** `false`  
+
+### <a name="min_shown_duration_milliseconds-team-photos">min_shown_duration_milliseconds
+**_description:_** The minimum number of milliseconds that a photo will be shown.  
+**_type:_** int  
+**_default:_** 4000  
+
+### <a name="extra_shown_duration_max_milliseconds-team-photos">extra_shown_duration_max_milliseconds
+**_description:_** The maximum number of extra milliseconds that a photo will be shown.  This is a random number of milliseconds added to the minimum duration.  
+**_type:_** int  
+**_default:_** 2500  
+
+### <a name="blink_duration_milliseconds-team-photos">blink_duration_milliseconds
+**_description:_** The number of milliseconds that a photo will blink for before showing the next photo.  
+**_type:_** int  
+**_default:_** 250  
+
+### <a name="colors-team-photos">colors
+**_description:_** A list of strings that represent the background colors of the mosaic tiles.  Colors should be in the format 0xAARRGGBB.  
+**_type:_** List<string>  
+
+### <a name="photo_files-team-photos">photo_files
+**_description:_** A list of strings that represent paths to the image files to be used in the mosaic.  This path should be relative to your dynamic files folder.  
+**_type:_** List<string>  
 
 # Supported Platforms
 **_type value_**: `"supported_platforms"`  
