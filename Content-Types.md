@@ -239,11 +239,11 @@ Content Values:
 
 ### <a name="colors-team-photos">colors
 **_description:_** A list of strings that represent the background colors of the mosaic tiles.  Colors should be in the format 0xAARRGGBB.  
-**_type:_** List<string>  
+**_type:_** List\<string\>  
 
 ### <a name="photo_files-team-photos">photo_files
 **_description:_** A list of strings that represent paths to the image files to be used in the mosaic.  This path should be relative to your dynamic files folder.  
-**_type:_** List<string>  
+**_type:_** List\<string\>  
 
 # Supported Platforms
 **_type value_**: `"supported_platforms"`  
