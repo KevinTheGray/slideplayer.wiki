@@ -180,7 +180,7 @@ Content Values:
 
 ### <a name="word_list-main-title-slide">word_list
 **_description:_** The list of words that will be displayed.  
-**_type:_** List<string>  
+**_type:_** List\<string\>  
 
 ### <a name="line_height-main-title-slide">line_height
 **_description:_** The line height between each word in the list of words.  
