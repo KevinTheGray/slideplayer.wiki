@@ -305,4 +305,4 @@ Content Values:
 **_description_**:  The flutter pillars slide from the Flutter Live '18 presentation.  Displays the four pillars and zooms in on each.  Good example of custom content utilizing advancement steps.
 
 Content Values:  
-There are far too many values for this content type to list for this slide, and I recommend just diving into presentation file and the dart file and playing around with the values.
+This slide is very nuanced, an there are far too many values for this content type to list for this slide, and I recommend just diving into presentation file and the dart file and playing around with the values.
