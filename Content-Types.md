@@ -247,7 +247,7 @@ Content Values:
 
 # Supported Platforms
 **_type value_**: `"supported_platforms"`  
-**_description_**:  The supported platforms slide from the Flutter Live '18 presentation.  Loops through a list of supported platforms.
+**_description_**:  The supported platforms slide from the Flutter Live '18 presentation.  Loops through a list of supported platforms wit a PageView.
 
 Content Values:  
 - [default_page](#default_page-supported_platforms)
@@ -272,7 +272,11 @@ Content Values:
 **_type:_** int  
 
 ### <a name="init_change_duration_millis-supported_platforms">init_change_duration_millis
-**_description:_** The initial number of milliseconds before the next page is animated to.
+**_description:_** The number of milliseconds the initial page is shown before animating to the next page of the PageView.  
+**_type:_** int  
+
+### <a name="page_change_duration_millis-supported_platforms">page_change_duration_millis
+**_description:_** The number of milliseconds a page is shown before animating to the next page of the PageView.  
 **_type:_** int  
 
 # Flutter Pillars
