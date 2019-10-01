@@ -272,11 +272,15 @@ Content Values:
 **_type:_** int  
 
 ### <a name="init_change_duration_millis-supported_platforms">init_change_duration_millis
-**_description:_** The number of milliseconds the initial page is shown before animating to the next page of the PageView.  
+**_description:_** The number of milliseconds the initial page is shown before animating to the next page of the PageView.   
 **_type:_** int  
 
 ### <a name="page_change_duration_millis-supported_platforms">page_change_duration_millis
 **_description:_** The number of milliseconds a page is shown before animating to the next page of the PageView.  
+**_type:_** int  
+
+### <a name="page_change_animation_duration_millis-supported_platforms">page_change_animation_duration_millis
+**_description:_** The number of milliseconds spent animating from one page to another.  
 **_type:_** int  
 
 # Flutter Pillars
