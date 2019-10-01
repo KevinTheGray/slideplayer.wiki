@@ -1,4 +1,4 @@
 - [Getting Started](Getting-Started) - Contains documentation on building and running the app.
 - [Slide Presentation JSON Structure](Slide-Presentation-JSON-Structure) - Contains a simple example JSON and documentation on the key/value information required to build a new Slide Presentation.
 - [Content Types](Content-Types) - Contains information on the content types available for use by default, and the key/value information required to use them.
-- [Exporting and Sharing](Exporting-and-Sharing-a-Presentation) - Contains information on exporting a build from XCode and how to share the presentation with others.
+- [Building and Sharing](Building-and-Sharing-a-Presentation) - Contains information on building Flutter Slides and how to share the presentation with others.
