@@ -15,18 +15,18 @@ This is a list of the content types available and a list of the content values f
 # Rect
 **_type value_**: `"rect"`  
 **_description_**:  A rectangle filled with a solid color  
-  
+
 Content Values:
 - [fill](#fill)
-  
+
 ### fill
 **_description:_** The fill color of the rectangle  
 **_type:_** string representing a color in `0xAARRGGBB` or `#RRGGBBAA` format.  
-  
+
 # Label
 **_type value_**: `"label"`  
 **_description_**:  Content that displays a text label
-  
+
 Content Values:
 - [text](#text)
 - [font_color](#font_color)
@@ -42,7 +42,7 @@ Content Values:
 ### text
 **_description:_** The text of the label.  
 **_type:_** string
-  
+
 ### font_color
 **_description:_** The color of the font.  
 **_type:_** string representing a color in `0xAARRGGBB` or `#RRGGBBAA` format.  
@@ -76,13 +76,13 @@ Content Values:
 **_type:_** boolean  
 
 ### align
-**_description:_** Specifies how the text should align within its bounding box.  The value must be one of the values specified in [align_utils.dart.](https://github.com/VGVentures/flutter_slides/blob/master/flutter_app/lib/utils/align_utils.dart)  
+**_description:_** Specifies how the text should align within its bounding box.  The value must be one of the values specified in [align_utils.dart.](https://github.com/flutter/slideplayer/blob/master/flutter_app/lib/utils/align_utils.dart)  
 **_type:_** string  
-  
+
 # Image
 **_type value_**: `"image"`  
 **_description_**:  Content that displays an image.
-  
+
 Content Values:  
 - [file](#file)
 - [asset](#asset)
@@ -98,19 +98,19 @@ Content Values:
 **_type:_** string  
 
 ### fit
-**_description:_** Specifies the box fit for the image.  The value must be one of the values specified in [image_utils.dart.](https://github.com/VGVentures/flutter_slides/blob/master/flutter_app/lib/utils/image_utils.dart)  
+**_description:_** Specifies the box fit for the image.  The value must be one of the values specified in [image_utils.dart.](https://github.com/flutter/slideplayer/blob/master/flutter_app/lib/utils/image_utils.dart)  
 **_type:_** string  
 **_default:_** `contain`  
 
 ### evict
-**_description:_** Specifies if the image should be evicted from the cache before loading. 
+**_description:_** Specifies if the image should be evicted from the cache before loading.
 **_type:_** boolean  
 **_default:_** `false`  
 
 # Lottie Animation
 **_type value_**: `"lottie_animation"`  
 **_description_**:  Content that displays a Lottie animation.
-  
+
 Content Values:  
 - [file](#file-lottie)
 - [asset](#asset-lottie)
@@ -126,7 +126,7 @@ Content Values:
 # Nima Actor
 **_type value_**: `"nima_actor"`  
 **_description_**:  Content that displays a 2Dimensions Nima actor.
-  
+
 Content Values:  
 - [asset](#asset-nima)
 - [animation_name](#animation_name-nima)
@@ -142,7 +142,7 @@ Content Values:
 # Flare Actor
 **_type value_**: `"flare_actor"`  
 **_description_**:  Content that displays a 2Dimensions Flare actor.
-  
+
 Content Values:  
 - [asset](#asset-flare)
 - [animation_name](#animation_name-flare)
@@ -158,41 +158,41 @@ Content Values:
 # Desktop Embedding
 **_type value_**: `"desktop_embedding"`  
 **_description_**:  Content that displays the default flutter app.  Good example of custom content.
-  
+
 Content Values:  
 none  
 
 # Coding Rolodex
 **_type value_**: `"coding_roldex_screen"`  
 **_description_**:  Content that displays what coding should be in a rolodexical style.  Good example of custom content.
-  
+
 Content Values:  
 none  
 
 # Main Title Slide
 **_type value_**: `"main_title_slide"`  
 **_description_**:  The main title slide from the Flutter Live '18 presentation.  Displays welcome in a many languages and has some neat glitch animations.
-  
+
 Content Values:  
 _Coming Soon_  
 
 # Team Photos
 **_type value_**: `"team_photos"`  
 **_description_**:  The team photos slide from the Flutter Live '18 presentation.  Displays the team photos in a square mosaic style.
-  
+
 Content Values:  
 _Coming Soon_  
 
 # Supported Platforms
 **_type value_**: `"supported_platforms"`  
 **_description_**:  The supported platforms slide from the Flutter Live '18 presentation.  Loops through a list of supported platforms.
-  
+
 Content Values:  
 _Coming Soon_  
 
 # Flutter Pillars
 **_type value_**: `"flutter_pillars"`  
 **_description_**:  The flutter pillars slide from the Flutter Live '18 presentation.  Displays the four pillars and zooms in on each.  Good example of custom content utilizing advancement steps.
-  
+
 Content Values:  
 _Coming Soon_  
