@@ -329,8 +329,8 @@ Content Values:
 **_type:_** string  
 
 ### <a name="cell_data-supported_platforms">cell_data
-**_description:_** A list of JSON objects that contain the title and image path for each page.  The key for the title is `title`, and the key for the image is `filepath`.  The image path should be relative to your dynamic files folder.  
-**_type:_** List<Object>  
+**_description:_** A list of JSON objects that contain the title and image path for each page.  The key for the title is `title`, and the key for the image is `filepath` and they are both strings.  The image path should be relative to your dynamic files folder.  
+**_type:_** List\<Object\>  
 
 ### <a name="debug_colors-supported_platforms">debug_colors
 **_description:_** Enable or disable debug colors.  
