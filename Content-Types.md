@@ -300,6 +300,14 @@ Content Values:
 **_description:_** The maximum font size of the tile of each page.  
 **_type:_** number  
 
+### <a name="image_height_min-supported_platforms">image_height_min
+**_description:_** The minimum image size of the tile of each page.  
+**_type:_** number  
+
+### <a name="image_height_max-supported_platforms">image_height_max
+**_description:_** The maximum image size of the tile of each page.  
+**_type:_** number  
+
 # Flutter Pillars
 **_type value_**: `"flutter_pillars"`  
 **_description_**:  The flutter pillars slide from the Flutter Live '18 presentation.  Displays the four pillars and zooms in on each.  Good example of custom content utilizing advancement steps.
