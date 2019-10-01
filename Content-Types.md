@@ -257,4 +257,4 @@ _Coming Soon_
 **_description_**:  The flutter pillars slide from the Flutter Live '18 presentation.  Displays the four pillars and zooms in on each.  Good example of custom content utilizing advancement steps.
 
 Content Values:  
-_Coming Soon_  
+There are far too many values for this content type to list for this slide, and I recommend just diving into presentation file and the dart file and playing around with the values.
