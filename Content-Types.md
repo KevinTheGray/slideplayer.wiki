@@ -179,16 +179,16 @@ Content Values:
 - [scroll_to](#scroll_to-main-title-slide)
 
 ### <a name="word_list-main-title-slide">word_list
-**_description:_** The list of words that will be displayed.
-**_type:_** List<string>
+**_description:_** The list of words that will be displayed.  
+**_type:_** List<string>  
 
-### <a name="line_height-main-title-slide">word_list
-**_description:_** The line height between each word in the list of words.
-**_type:_** number
+### <a name="line_height-main-title-slide">line_height
+**_description:_** The line height between each word in the list of words.  
+**_type:_** number  
 
-### <a name="scroll_to-main-title-slide">word_list
-**_description:_** The position in the list that the list will auto-scroll to over an hour.
-**_type:_** number
+### <a name="scroll_to-main-title-slide">scroll_to
+**_description:_** The position in the list that the list will auto-scroll to over an hour.  
+**_type:_** number  
 
 # Team Photos
 **_type value_**: `"team_photos"`  
