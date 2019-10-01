@@ -250,7 +250,22 @@ Content Values:
 **_description_**:  The supported platforms slide from the Flutter Live '18 presentation.  Loops through a list of supported platforms.
 
 Content Values:  
-_Coming Soon_  
+- [default_page](#default_page-supported_platforms)
+- [debug_colors](#debug_colors-supported_platforms)
+- [init_change_duration_millis](#init_change_duration_millis-supported_platforms)
+- [page_change_duration_millis](#page_change_duration_millis-supported_platforms)
+- [page_change_animation_duration_millis](#page_change_animation_duration_millis-supported_platforms)
+- [page_change_curve](#page_change_curve-supported_platforms)
+- [title_font_size_min](#title_font_size_min-supported_platforms)
+- [title_font_size_max](#title_font_size_max-supported_platforms)
+- [image_height_min](#image_height_min-supported_platforms)
+- [image_height_max](#image_height_max-supported_platforms)
+- [container_height_min](#container_height_min-supported_platforms)
+- [container_height_max](#container_height_max-supported_platforms)
+- [viewport_fraction](#viewport_fraction-supported_platforms)
+- [title_top_padding](#title_top_padding-supported_platforms)
+- [title_font_color](#title_font_color-supported_platforms)
+- [cell_data](#cell_data-supported_platforms)
 
 # Flutter Pillars
 **_type value_**: `"flutter_pillars"`  
