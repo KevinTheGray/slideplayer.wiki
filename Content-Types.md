@@ -283,6 +283,11 @@ Content Values:
 **_description:_** The number of milliseconds spent animating from one page to another.  
 **_type:_** int  
 
+### <a name="page_change_curve-supported_platforms">page_change_curve
+**_description:_** The curve for the page animation.  Must match one of the options available in the [curve_utils.dart](https://github.com/flutter/slideplayer/blob/master/flutter_app/lib/utils/curve_utils.dart) file.  
+**_type:_** string    
+**_default:_** `linear`  
+
 # Flutter Pillars
 **_type value_**: `"flutter_pillars"`  
 **_description_**:  The flutter pillars slide from the Flutter Live '18 presentation.  Displays the four pillars and zooms in on each.  Good example of custom content utilizing advancement steps.
