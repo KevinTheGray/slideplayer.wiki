@@ -251,7 +251,6 @@ Content Values:
 
 Content Values:  
 - [default_page](#default_page-supported_platforms)
-- [debug_colors](#debug_colors-supported_platforms)
 - [init_change_duration_millis](#init_change_duration_millis-supported_platforms)
 - [page_change_duration_millis](#page_change_duration_millis-supported_platforms)
 - [page_change_animation_duration_millis](#page_change_animation_duration_millis-supported_platforms)
@@ -266,6 +265,15 @@ Content Values:
 - [title_top_padding](#title_top_padding-supported_platforms)
 - [title_font_color](#title_font_color-supported_platforms)
 - [cell_data](#cell_data-supported_platforms)
+- [debug_colors](#debug_colors-supported_platforms)
+
+### <a name="default_page-supported_platforms">default_page
+**_description:_** The default page that the slide will start on.  
+**_type:_** int  
+
+### <a name="init_change_duration_millis-supported_platforms">init_change_duration_millis
+**_description:_** The initial number of milliseconds before the next page is animated to.
+**_type:_** int  
 
 # Flutter Pillars
 **_type value_**: `"flutter_pillars"`  
