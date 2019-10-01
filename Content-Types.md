@@ -174,7 +174,21 @@ none
 **_description_**:  The main title slide from the Flutter Live '18 presentation.  Displays welcome in a many languages and has some neat glitch animations.
 
 Content Values:  
-_Coming Soon_  
+- [word_list](#word_list-main-title-slide)
+- [line_height](#line_height-main-title-slide)
+- [scroll_to](#scroll_to-main-title-slide)
+
+### <a name="word_list-main-title-slide">word_list
+**_description:_** The list of words that will be displayed.
+**_type:_** List<string>
+
+### <a name="line_height-main-title-slide">word_list
+**_description:_** The line height between each word in the list of words.
+**_type:_** number
+
+### <a name="scroll_to-main-title-slide">word_list
+**_description:_** The position in the list that the list will auto-scroll to over an hour.
+**_type:_** number
 
 # Team Photos
 **_type value_**: `"team_photos"`  
